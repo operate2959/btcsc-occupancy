@@ -44,3 +44,4 @@ date,dow,start,end,minutes,cause,closed_day
 2026-11-14,Sat,07:06,08:54,108,site timed out,False
 2026-11-14,Sat,08:55,08:56,1,not sampled (collector was not running),False
 2026-12-01,Tue,09:51,09:57,6,not sampled (collector was not running),False
+2026-12-10,Thu,14:51,14:53,2,not sampled (collector was not running),False
