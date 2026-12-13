@@ -45,3 +45,5 @@ date,dow,start,end,minutes,cause,closed_day
 2026-11-14,Sat,08:55,08:56,1,not sampled (collector was not running),False
 2026-12-01,Tue,09:51,09:57,6,not sampled (collector was not running),False
 2026-12-10,Thu,14:51,14:53,2,not sampled (collector was not running),False
+2026-12-13,Sun,06:00,12:00,360,pull failed: btcsc: <urlopen error [Errno -3] Temporary failure in name resolution>,False
+2026-12-13,Sun,12:01,12:02,1,not sampled (collector was not running),False
