@@ -658,3 +658,6 @@
 2026-12-17 16:47 btcsc gym=35/120 swim=16/150 ice=12/300
 2026-12-17 16:48 btcsc gym=34/120 swim=16/150 ice=12/300
 2026-12-17 16:49 ERROR btcsc: The read operation timed out
+2026-12-17 16:52 ERROR btcsc: The read operation timed out
+2026-12-17 16:55 ERROR btcsc: The read operation timed out
+2026-12-17 16:58 ERROR btcsc: The read operation timed out
