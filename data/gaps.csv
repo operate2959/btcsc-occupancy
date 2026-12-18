@@ -49,3 +49,7 @@ date,dow,start,end,minutes,cause,closed_day
 2026-12-13,Sun,12:01,12:02,1,not sampled (collector was not running),False
 2026-12-17,Thu,16:49,17:22,33,site timed out,False
 2026-12-17,Thu,17:23,17:24,1,not sampled (collector was not running),False
+2026-12-18,Fri,10:30,10:31,1,not sampled (collector was not running),False
+2026-12-18,Fri,10:41,10:42,1,not sampled (collector was not running),False
+2026-12-18,Fri,10:43,10:44,1,not sampled (collector was not running),False
+2026-12-18,Fri,10:46,10:47,1,not sampled (collector was not running),False
